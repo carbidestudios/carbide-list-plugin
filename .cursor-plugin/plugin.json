@@ -1,7 +1,7 @@
 {
   "name": "carbide-list",
-  "version": "0.3.2",
-  "description": "Know where every punch-list item stands on every project, without driving out. Ask what needs you today, turn walkthrough notes into items, check your crews' finished work and photos, verify it or send it back with the reason, and answer homeowners and crews. Foremen connect with their Crew link to see their work, record what they are waiting on, and report it finished, in English or Spanish.",
+  "version": "0.3.3",
+  "description": "The punch list your crews open from a text: no app, no accounts. Ask what needs you today, turn walkthrough notes into items, check your crews' finished work and photos, verify it or send it back with what is left, see exactly what is left to close out each project, and answer homeowners and crews. Foremen connect with their Crew link, in English or Spanish.",
   "author": { "name": "Carbide Studios" },
   "homepage": "https://carbidelist.com",
   "repository": "https://github.com/carbidestudios/carbide-list-plugin",

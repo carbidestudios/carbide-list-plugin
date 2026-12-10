@@ -1,13 +1,14 @@
 # Carbide List for your AI agent
 
-**Know where every punch-list item stands on every project, without driving out.**
+**The punch list your crews open from a text. No app, no accounts.**
 
-Carbide List is the punch-list app built for home builders. Builders, crews and homeowners work from one list, and nothing counts as finished until the builder says so. This plugin connects your AI agent to your Carbide List account, so your punch lists answer back:
+Carbide List is a punch list for home builders. Photograph what needs fixing on the walk. Each trade gets a link to just their items, in English or Spanish. They send back a photo when it is done, and you decide when it is finished. This plugin connects your AI agent to your Carbide List account, so your punch lists answer back:
 
 - **"What needs me today?"** One answer across every project: work ready for you to check, homeowner questions and crew messages waiting, and what is blocked, on what, and since when.
-- **Walkthrough to list.** Paste or dictate your notes; your agent drafts the items by room and trade and adds the ones you approve.
-- **Check work from where you are.** It reads the crew's note, looks at their photos, and tells you what it sees. You verify it or send it back with the reason.
-- **Keep everyone moving.** Answer homeowners and crews, in English or Spanish, and put crews on the projects that need them.
+- **Walkthrough to list.** Paste or dictate your notes; your agent drafts the items by room and trade and adds the ones you approve, sorted so each trade sees its own.
+- **Check work without driving out.** It reads the crew's note, looks at their photos, and tells you what it sees. You verify it or send it back with what is left.
+- **Close out without the scramble.** Ask what is left on a project and get every open item by trade, what each is waiting on, and the finished work still waiting on your check.
+- **Keep everyone moving.** Tell a crew what changes tomorrow and answer homeowners and crews, in English or Spanish.
 
 It works in Claude Code, Codex, and Grok Build.
 

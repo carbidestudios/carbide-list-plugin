@@ -1,6 +1,6 @@
 ---
 name: carbide-list-builder
-description: Help a home Builder with their Carbide List punch lists. Use when a Builder asks what needs them today, what is open, ready for review, or blocked across their projects or houses, wants walkthrough notes turned into punch-list items, wants finished work checked, verified or sent back, wants to answer homeowners or crews, or wants to choose which crews are on which projects.
+description: Help a home Builder with their Carbide List punch lists. Use when a Builder asks what needs them today, what is open, ready for review, or blocked across their projects or houses, what is left to close out a project, wants walkthrough notes turned into punch-list items, wants finished work checked, verified or sent back, wants to answer homeowners or crews, or wants to choose which crews are on which projects.
 ---
 
 # Carbide List for Builders
@@ -30,6 +30,16 @@ Use `get_portfolio_updates` when they ask what changed. A blocker whose expected
 1. For an item Ready for review, read its `completionNote` and call `get_item_photos` with `kind` `completion` to look at the Crew's photos.
 2. Tell the Builder what you see, plainly, and what you would do: verify it, or send it back with a reason.
 3. Only after the Builder says yes, call `verify_item`, or `send_back_item` with the exact reason they agreed to.
+
+## Closing out a project
+
+When the Builder asks what is left on a project, or wants to close it out:
+
+1. Call `get_punch_list` for that project.
+2. Reply by trade: each item still open, what it is waiting on and the date if one is recorded, and the work that is Ready for review and waiting on the Builder. Say how many are left in all.
+3. Offer to go through the Ready for review items one at a time, as in Checking finished work. Verify or send back only on the Builder's yes for that item.
+
+Archiving the project and the record (the PDFs and the spreadsheet) are done in Carbide List, not through this connection. Say so when the list is done.
 
 ## Telling a crew what to do
 
