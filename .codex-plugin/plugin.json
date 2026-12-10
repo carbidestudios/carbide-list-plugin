@@ -1,7 +1,7 @@
 {
   "name": "carbide-list",
-  "version": "0.3.1",
-  "description": "Run your Carbide List punch lists from Codex. Builders see what needs them across every project, turn walkthrough notes into items, check finished work and photos, verify it or send it back, and answer homeowners and crews. Foremen connect with their Crew link.",
+  "version": "0.3.2",
+  "description": "Know where every punch-list item stands on every project, without driving out. Ask what needs you today, turn walkthrough notes into items, check your crews' finished work and photos, verify it or send it back, and answer homeowners and crews. Foremen connect with their Crew link.",
   "author": { "name": "Carbide Studios", "url": "https://carbidelist.com" },
   "homepage": "https://carbidelist.com",
   "repository": "https://github.com/carbidestudios/carbide-list-plugin",
@@ -11,8 +11,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Carbide List",
-    "shortDescription": "Punch lists for every project",
-    "longDescription": "Connect Carbide List to see what needs you today across your projects, turn walkthrough notes into punch-list items, check finished work and its photos, verify it or send it back, and answer homeowners and crews. You choose each permission when you connect, and every write permission starts off. Foremen connect with the Crew link their Builder sent them. Works in English and Spanish.",
+    "shortDescription": "Punch lists that answer back",
+    "longDescription": "Carbide List is the punch-list app built for home builders. Connect it and ask what needs you today: Codex reads every project and tells you what is ready to check, which homeowner questions and crew messages are waiting, and what is blocked and since when. Turn walkthrough notes into items, check a crew's finished work and photos, verify it or send it back with the reason, and answer homeowners and crews. You choose each permission when you connect, and everything that changes anything starts off. Foremen connect with the Crew link their Builder sent. Works in English and Spanish.",
     "developerName": "Carbide Studios",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],

@@ -1,6 +1,15 @@
 # Carbide List for your AI agent
 
-Carbide List is a punch-list app for home builders, their crews, and homeowners. This plugin connects your AI agent to your Carbide List account and teaches it how builders and crews use it. It works in Claude Code, Codex, and Grok Build.
+**Know where every punch-list item stands on every project, without driving out.**
+
+Carbide List is the punch-list app built for home builders. Builders, crews and homeowners work from one list, and nothing counts as finished until the builder says so. This plugin connects your AI agent to your Carbide List account, so your punch lists answer back:
+
+- **"What needs me today?"** One answer across every project: work ready for you to check, homeowner questions and crew messages waiting, and what is blocked, on what, and since when.
+- **Walkthrough to list.** Paste or dictate your notes; your agent drafts the items by room and trade and adds the ones you approve.
+- **Check work from where you are.** It reads the crew's note, looks at their photos, and tells you what it sees. You verify it or send it back with the reason.
+- **Keep everyone moving.** Answer homeowners and crews, in English or Spanish, and put crews on the projects that need them.
+
+It works in Claude Code, Codex, and Grok Build.
 
 ## Install
 
