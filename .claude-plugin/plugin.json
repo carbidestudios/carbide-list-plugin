@@ -1,7 +1,7 @@
 {
   "name": "carbide-list",
   "displayName": "Carbide List",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Run your Carbide List punch lists from your AI agent. Builders see what needs them across every project, turn walkthrough notes into items, check finished work and photos, verify it or send it back, and answer homeowners and crews. Foremen connect with their Crew link to check their work, record what they are waiting on, and report it finished, in English or Spanish.",
   "author": { "name": "Carbide Studios", "url": "https://carbidelist.com" },
   "homepage": "https://carbidelist.com",

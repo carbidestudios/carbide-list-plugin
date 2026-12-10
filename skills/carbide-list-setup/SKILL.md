@@ -9,7 +9,7 @@ Carbide List is a punch-list app for home builders, their crews, and homeowners.
 
 ## First, see where things stand
 
-If `get_connection_context` is among your tools, call it. Tell the person, in a sentence or two, who is connected (the Builder's company, or the crew's name), how many projects you can see, and what you may do. Then carry on with the carbide-list-builder or carbide-list-crew skill.
+If `get_connection_context` is among your tools, call it. Tell the person, in a sentence or two, what is connected (a Builder's connection, or the crew's name and company), how many projects you can see, and what you may do. Then carry on with the carbide-list-builder or carbide-list-crew skill.
 
 If it is not among your tools, or it fails saying sign-in is needed, the person has to sign in. Only they can: do not run a sign-in command yourself, and do not look through their files or settings for the connection. Give them the one line for the app this conversation is in:
 

@@ -19,7 +19,7 @@ Every change needs its own `mutationId`: a new random UUID each time. You can wr
 
 When the Builder asks "what needs me today" or similar:
 
-1. From `get_portfolio`, pick projects with work ready for review, blocked items, waiting questions (`questionsWaiting`), waiting crew messages (`crewMessagesWaiting`), or recent activity.
+1. From `get_portfolio`, pick every project with open work (`open`), work ready for review (`readyForReview`), waiting questions (`questionsWaiting`), waiting crew messages (`crewMessagesWaiting`), or recent activity. The portfolio does not say what is blocked; that shows only in each project's punch list.
 2. Call `get_punch_list` for those projects.
 3. Reply with short lists: ready for you to check, questions and crew messages waiting on you, blocked (what each item is waiting on and the expected date), and sent back or new since yesterday. Name the project and floor for every item. Skip empty lists.
 
