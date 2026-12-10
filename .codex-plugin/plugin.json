@@ -1,0 +1,32 @@
+{
+  "name": "carbide-list",
+  "version": "0.3.0",
+  "description": "Run your Carbide List punch lists from Codex. Builders see what needs them across every project, turn walkthrough notes into items, check finished work and photos, verify it or send it back, and answer homeowners and crews. Foremen connect with their Crew link.",
+  "author": { "name": "Carbide Studios", "url": "https://carbidelist.com" },
+  "homepage": "https://carbidelist.com",
+  "repository": "https://github.com/carbidestudios/carbide-list-plugin",
+  "license": "MIT",
+  "keywords": ["punch list", "construction", "home builder", "crew", "field work"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Carbide List",
+    "shortDescription": "Punch lists for every project",
+    "longDescription": "Connect Carbide List to see what needs you today across your projects, turn walkthrough notes into punch-list items, check finished work and its photos, verify it or send it back, and answer homeowners and crews. You choose each permission when you connect, and every write permission starts off. Foremen connect with the Crew link their Builder sent them. Works in English and Spanish.",
+    "developerName": "Carbide Studios",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://carbidelist.com",
+    "privacyPolicyURL": "https://carbidelist.com/privacy/",
+    "termsOfServiceURL": "https://carbidelist.com/terms/",
+    "brandColor": "#17181A",
+    "defaultPrompt": [
+      "What needs me today across my Carbide List projects? Do not change anything.",
+      "Turn my walkthrough notes into punch-list items and show me before adding them.",
+      "Check the work that is ready for review and tell me what you would verify."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png",
+    "screenshots": []
+  }
+}

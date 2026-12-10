@@ -1,22 +1,67 @@
-# Carbide List for Claude
+# Carbide List for your AI agent
 
-Carbide List is a punch-list app for home builders, their crews, and homeowners. This plugin connects Claude to your Carbide List account and teaches it how builders and crews use it.
+Carbide List is a punch-list app for home builders, their crews, and homeowners. This plugin connects your AI agent to your Carbide List account and teaches it how builders and crews use it. It works in Claude Code, Codex, and Grok Build.
+
+## Install
+
+**Claude Code**
+
+```
+/plugin install carbide-list --marketplace carbidestudios/carbide-list-plugin
+```
+
+Then type `/mcp`, choose `carbide-list`, and **Authenticate**.
+
+On a Claude Code older than 2.1.275, add the marketplace first: `/plugin marketplace add carbidestudios/carbide-list-plugin`, then `/plugin install carbide-list@carbide-list`.
+
+**Codex**
+
+```
+codex plugin marketplace add carbidestudios/carbide-list-plugin
+codex plugin add carbide-list@carbide-list
+codex mcp login carbide-list
+```
+
+**Grok Build**
+
+```
+grok plugin install carbidestudios/carbide-list-plugin --trust
+```
+
+Then type `/mcps`, select `carbide-list`, and press `i` to sign in.
+
+**Claude desktop, web or phone**
+
+In Carbide List, open **Agent access → Connect your agent → Open in Claude**.
+
+## Sign in
+
+A browser opens on Carbide List.
+
+1. Builders sign in to their Carbide List account. Foremen and crew leads paste the Crew link their Builder sent them under **On a crew?**
+2. Choose what your agent may do. Reading is always on. Every other permission starts off.
+3. Choose **Approve**.
+
+Then ask: "What needs me today across my projects? Do not change anything."
 
 ## Who it is for
 
-- **Builders** connect by signing in to their Carbide List account. Claude can show what is open, ready for review, and blocked across every house, turn walkthrough notes into punch-list items after you confirm them, sort items by trade, and record what an item is waiting on. You choose these permissions on the consent screen.
-- **Foremen and crew leads** connect with the Crew link their Builder sent them. Claude sees only the houses the Builder shared with that crew, in English or Spanish. It can list the crew's work, track what an item is waiting on, suggest where to buy parts, add notes, and mark work ready for the Builder to review.
+- **Builders** see what is open, ready for review, and blocked across every project, turn walkthrough notes into punch-list items, sort items by trade, record what an item is waiting on, look at a crew's photos, verify work or send it back, tell a crew what needs doing, answer homeowner questions and crew messages, and put crews on projects or take them off. Your agent shows you the words before it sends anything to a person.
+- **Foremen and crew leads** see only the projects their Builder shared with that crew, in English or Spanish. Their agent can list the crew's work, track what an item is waiting on, suggest where to buy parts, add notes, message the Builder, and mark work ready for the Builder to review.
 
-## Setup
+## What your agent can never do
 
-1. Install the plugin, then open its Connectors tab and connect Carbide List.
-2. Builders: choose **Sign in to continue**. Crews: paste your Crew link under **On a crew?**
-3. Review the permissions and approve.
+It cannot complete work for a crew, delete anything, add or change photos, invite people, make or change crew links, or see a project you do not have access to. A crew's connection cannot verify or close work.
 
-## What Claude can never do
+## Turning it off
 
-Claude cannot verify or close work, delete anything, manage photos, invite people, or see a house you do not have access to. Builders can see and turn off crew connections under Crews in Carbide List. Replacing a Crew link also turns off every connection made with it.
+Builders open **Agent access** in Carbide List and choose **Revoke**. A crew's connection shows on that crew under **Crews**, where the Builder can **Disconnect** it. Replacing a Crew link also turns off every connection made with it.
+
+## What is in this plugin
+
+- A connection to `https://app.carbidelist.com/mcp/portfolio`. You sign in on Carbide List; the plugin holds no password or key.
+- Three skills: `carbide-list-setup` (connect, check, or fix the connection), `carbide-list-builder`, and `carbide-list-crew`.
 
 ## Support
 
-https://carbidelist.com
+https://carbidelist.com · [Privacy](https://carbidelist.com/privacy/) · [Terms](https://carbidelist.com/terms/)

@@ -1,0 +1,17 @@
+{
+  "name": "carbide-list",
+  "description": "Carbide List: punch lists for home builders, their crews, and homeowners.",
+  "owner": {
+    "name": "Carbide Studios",
+    "url": "https://carbidelist.com"
+  },
+  "plugins": [
+    {
+      "name": "carbide-list",
+      "source": "./",
+      "description": "Run your Carbide List punch lists from your AI agent: what needs you today, walkthrough notes to items, checking finished work, and answering homeowners and crews.",
+      "category": "productivity",
+      "homepage": "https://carbidelist.com"
+    }
+  ]
+}
