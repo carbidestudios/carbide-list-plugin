@@ -1,6 +1,6 @@
 {
   "name": "carbide-list",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "The punch list your crews open from a text: no app, no accounts. Ask what needs you today, turn walkthrough notes into items, check your crews' finished work and photos, see what is left to close out each project, and answer homeowners and crews. Foremen connect with their Crew link.",
   "author": { "name": "Carbide Studios", "url": "https://carbidelist.com" },
   "homepage": "https://carbidelist.com",
@@ -12,11 +12,12 @@
   "interface": {
     "displayName": "Carbide List",
     "shortDescription": "Punch lists that answer back",
-    "longDescription": "Carbide List is a punch list your crews open from a text: each trade gets a link to just their items, with no app to install and no account, and nothing is finished until you say so. Connect it and ask what needs you today: Codex reads every project and tells you what is ready to check, which homeowner questions and crew messages are waiting, and what is blocked and since when. Turn walkthrough notes into items, check a crew's finished work and photos, verify it or send it back with what is left, and see exactly what is left to close out a project. You choose each permission when you connect, and everything that changes anything starts off. Works in English and Spanish.",
+    "longDescription": "Carbide List is a punch list your crews open from a text: each trade gets a link to just their items, with no app to install and no account, and nothing is finished until you say so. Connect it and ask what needs you today: Codex can show what is ready to check, what is blocked, and which homeowner questions and crew messages need an answer across the projects you share. Turn walkthrough notes into items, check a crew's finished work and photos, verify it or send it back with what is left, and see exactly what is left to close out a project. You choose which work Codex can change when you connect. Only the Builder can approve finished work. Works in English and Spanish.",
     "developerName": "Carbide Studios",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://carbidelist.com",
+    "supportURL": "https://carbidelist.com/#contact",
     "privacyPolicyURL": "https://carbidelist.com/privacy/",
     "termsOfServiceURL": "https://carbidelist.com/terms/",
     "brandColor": "#17181A",

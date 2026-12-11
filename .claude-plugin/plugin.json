@@ -1,7 +1,7 @@
 {
   "name": "carbide-list",
   "displayName": "Carbide List",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "The punch list your crews open from a text: no app, no accounts. Ask what needs you today, turn walkthrough notes into items, check your crews' finished work and photos, verify it or send it back with what is left, see exactly what is left to close out each project, and answer homeowners and crews. Foremen connect with their Crew link, in English or Spanish.",
   "author": { "name": "Carbide Studios", "url": "https://carbidelist.com" },
   "homepage": "https://carbidelist.com",

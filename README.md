@@ -49,7 +49,7 @@ In Carbide List, open **Agent access → Connect your agent → Open in Claude**
 A browser opens on Carbide List.
 
 1. Builders sign in to their Carbide List account. Foremen and crew leads paste the Crew link their Builder sent them under **On a crew?**
-2. Choose what your agent may do. Reading is always on. Every other permission starts off.
+2. Choose what your agent may do. Reading is always on. Optional permissions start off. Builders can also send product feedback with the basic connection.
 3. Choose **Approve**.
 
 Then ask: "What needs me today across my projects? Do not change anything."
@@ -57,7 +57,7 @@ Then ask: "What needs me today across my projects? Do not change anything."
 ## Who it is for
 
 - **Builders** see what is open, ready for review, and blocked across every project, turn walkthrough notes into punch-list items, sort items by trade, record what an item is waiting on, look at a crew's photos, verify work or send it back, tell a crew what needs doing, answer homeowner questions and crew messages, and put crews on projects or take them off. Your agent shows you the words before it sends anything to a person.
-- **Foremen and crew leads** see only the projects their Builder shared with that crew, in English or Spanish. Their agent can list the crew's work, track what an item is waiting on, suggest where to buy parts, add notes, message the Builder, and mark work ready for the Builder to review.
+- **Foremen and crew leads** see only the projects their Builder shared with that crew, in English or Spanish. Their agent can list the crew's work, track what an item is waiting on, make a parts list and ask for supplier suggestions, add notes, message the Builder, and mark work ready for the Builder to review.
 
 ## What your agent can never do
 
