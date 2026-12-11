@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Carbide List">
-  <rect width="512" height="512" fill="#fff"/>
-  <g transform="translate(66.56 66.56) scale(5.92)">
-    <path fill="#17181a" d="M56.25 46L32 60L7.75 46L7.75 18L32 4L56.25 18L46.29 23.75L32 15.5L17.71 23.75L17.71 40.25L32 48.5L46.29 40.25Z"/>
-    <path fill="#c83e49" d="M56.25 20.89L56.25 43.11L46.29 37.36L46.29 26.64Z"/>
-  </g>
-</svg>

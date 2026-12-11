@@ -1,6 +1,6 @@
 {
   "name": "carbide-list",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "The punch list your crews open from a text: no app, no accounts. Ask what needs you today, turn walkthrough notes into items, check your crews' finished work and photos, see what is left to close out each project, and answer homeowners and crews. Foremen connect with their Crew link.",
   "author": { "name": "Carbide Studios", "url": "https://carbidelist.com" },
   "homepage": "https://carbidelist.com",
@@ -26,8 +26,8 @@
       "Turn my walkthrough notes into punch-list items and show me before adding them.",
       "What is left to close out this project? List it by trade and what each item is waiting on."
     ],
-    "composerIcon": "./assets/icon.svg",
-    "logo": "./assets/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "logo": "./.claude-plugin/icon.png",
     "screenshots": []
   }
 }
